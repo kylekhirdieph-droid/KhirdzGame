@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="KHIRDZ LIVE - Interactive streaming gaming platform.">
+  <title>KHIRDZ LIVE</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #080b10; color: #fff; }
+    header { height: 75px; padding: 0 8%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #202630; background: #0b0f15; }
+    .logo { font-size: 23px; font-weight: 900; letter-spacing: 2px; color: #a3ff68; }
+    nav { display: flex; gap: 25px; }
+    nav a { color: #aeb6c2; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: #a3ff68; }
+    .hero { min-height: 550px; padding: 100px 8%; display: flex; align-items: center; background: radial-gradient(circle at 80% 40%, #20351e 0%, transparent 40%), #080b10; }
+    .hero-content { max-width: 650px; }
+    .tag { color: #a3ff68; font-size: 13px; letter-spacing: 3px; font-weight: bold; margin-bottom: 20px; }
+    h1 { font-size: clamp(42px, 7vw, 75px); line-height: 1.05; margin-bottom: 25px; }
+    h1 span { color: #a3ff68; }
+    .description { color: #aeb6c2; line-height: 1.8; font-size: 16px; margin-bottom: 30px; }
+    .btn { display: inline-block; background: #a3ff68; color: #080b10; padding: 15px 27px; border-radius: 7px; font-weight: bold; text-decoration: none; transition: .2s; }
+    .btn:hover { background: #c0ff9b; transform: translateY(-3px); }
+    section { padding: 75px 8%; }
+    .section-title { font-size: 32px; margin-bottom: 15px; }
+    .section-description { color: #929ba8; margin-bottom: 35px; line-height: 1.7; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .feature-card { padding: 28px; background: #111720; border: 1px solid #252e39; border-radius: 12px; transition: .2s; }
+    .feature-card:hover { border-color: #a3ff68; transform: translateY(-4px); }
+    .feature-card h3 { color: #a3ff68; margin-bottom: 12px; }
+    .feature-card p { color: #aeb6c2; font-size: 14px; line-height: 1.7; }
+    .download { background: #111720; text-align: center; }
+    .download p { color: #aeb6c2; margin: 20px 0 30px; }
+    footer { padding: 30px 8%; text-align: center; color: #727d8b; font-size: 13px; border-top: 1px solid #202630; }
+    @media (max-width: 600px) {
+      header { padding: 0 5%; }
+      nav { gap: 12px; }
+      nav a { font-size: 11px; }
+      .hero { padding: 80px 6%; }
+      section { padding: 60px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">KHIRDZ LIVE</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="tag">INTERACTIVE STREAMING PLATFORM</div>
+        <h1>YOUR STREAM.<br>YOUR RULES.<br><span>YOUR GAME.</span></h1>
+        <p class="description">Take your livestream to another level. Connect your audience, create interactive events, and let viewers control the action in your games.</p>
+        <a href="#features" class="btn">EXPLORE FEATURES</a>
+      </div>
+    </section>
+    <section id="features">
+      <h2 class="section-title">Platform Features</h2>
+      <p class="section-description">Everything you need to make your livestream interactive.</p>
+      <div class="features">
+        <div class="feature-card"><h3>TikTok LIVE</h3><p>Connect your livestream and monitor viewer interactions and incoming events.</p></div>
+        <div class="feature-card"><h3>Games</h3><p>Create exciting interactive gaming experiences for your livestream audience.</p></div>
+        <div class="feature-card"><h3>Actions &amp; Events</h3><p>Customize what happens when viewers send gifts, likes, comments, or follows.</p></div>
+        <div class="feature-card"><h3>OBS Overlays</h3><p>Display leaderboards, top likers, top gifters, and live statistics.</p></div>
+        <div class="feature-card"><h3>Sound Alerts</h3><p>Add sounds and notifications to make every interaction more exciting.</p></div>
+        <div class="feature-card"><h3>Leaderboard</h3><p>Recognize your most active viewers through interactive leaderboards.</p></div>
+      </div>
+    </section>
+    <section class="download" id="download">
+      <h2 class="section-title">Ready to Go LIVE?</h2>
+      <p>Start building your own interactive streaming experience with KHIRDZ LIVE.</p>
+      <a href="#" class="btn" id="downloadBtn">DOWNLOAD KHIRDZ LIVE</a>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> KHIRDZ LIVE. All rights reserved.<br><br>Created by KHIRDZ</footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("downloadBtn").addEventListener("click", function(event) {
+      event.preventDefault();
+      alert("KHIRDZ LIVE download is not available yet.");
+    });
+  </script>
+</body>
+</html>
